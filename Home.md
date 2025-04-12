@@ -3,3 +3,12 @@
 * l
 * ver
 * wng
+
+## Reference
+[気象庁(Japan Meteorological Agency)](https://www.jma.go.jp/jma/index.html)   
+[気象特別警報・警報・注意報パラメータ](https://doc01.pf.iij-engineering.co.jp/pub/sdkdoc/v1/ja_JP/restapi/rest_jmaweather_ver1.html)   
+[Pythonで気象警報・注意報を取得する【気象庁防災情報XML】 #気象庁XML - Qiita](https://qiita.com/Ri-chan041213/items/fbb5423e422bf533766d)   
+[Pythonで実用Discord Bot(discordpy解説) #Python3 - Qiita](https://qiita.com/1ntegrale9/items/9d570ef8175cf178468f)   
+[[Python]Discord Botのつくりかた #Python3 - Qiita](https://qiita.com/shown_it/items/6e7fb7777f45008e0496)   
+[コマンド - Discord.py](https://discordpy.readthedocs.io/ja/stable/ext/commands/commands.html)   
+このBotを製作するにあたって情報を使用・参考にさせていただきました。ありがとうございます。
