@@ -2,7 +2,7 @@
 ## Command List
 * l
 * ver
-* wng
+* [wng](https://github.com/J-KITAKATA/weather-warning-get/blob/main/wng-list.txt)
 
 ## Reference
 [気象庁(Japan Meteorological Agency)](https://www.jma.go.jp/jma/index.html)   
