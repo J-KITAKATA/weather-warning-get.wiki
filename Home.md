@@ -1,4 +1,7 @@
 # Welcome to the weather-warning-get wiki!
+## Command prefix
+`w!`
+
 ## Command List
 * l
 * ver
