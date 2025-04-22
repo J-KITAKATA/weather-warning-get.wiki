@@ -4,6 +4,7 @@
 * ver
 * [wng](https://github.com/J-KITAKATA/weather-warning-get/blob/main/wng-list.txt)
 * eq
+* lgm
 
 ## Reference
 [気象庁(Japan Meteorological Agency)](https://www.jma.go.jp/jma/index.html)   
@@ -12,4 +13,6 @@
 [Pythonで実用Discord Bot(discordpy解説) #Python3 - Qiita](https://qiita.com/1ntegrale9/items/9d570ef8175cf178468f)   
 [[Python]Discord Botのつくりかた #Python3 - Qiita](https://qiita.com/shown_it/items/6e7fb7777f45008e0496)   
 [コマンド - Discord.py](https://discordpy.readthedocs.io/ja/stable/ext/commands/commands.html)   
+[P2P地震情報](https://www.p2pquake.net/)   
+[CPS-IIPリスクウォッチャー](https://agora.ex.nii.ac.jp/cps/)   
 このBotを製作するにあたって情報を使用・参考にさせていただきました。ありがとうございます。
