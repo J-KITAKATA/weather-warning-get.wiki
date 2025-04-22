@@ -3,6 +3,7 @@
 * l
 * ver
 * [wng](https://github.com/J-KITAKATA/weather-warning-get/blob/main/wng-list.txt)
+* eq
 
 ## Reference
 [気象庁(Japan Meteorological Agency)](https://www.jma.go.jp/jma/index.html)   
